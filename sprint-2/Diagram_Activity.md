@@ -29,12 +29,15 @@ flowchart TD
     O --> P[Penghuni Melihat Status Lunas]
     P --> Q([Selesai])
 ```
-## Penjelasan Diagram Konteks
+## Penjelasan Diagram Activity
 
-Diagram konteks menggambarkan hubungan antara Sistem Informasi Manajemen Kos dengan pihak-pihak yang berinteraksi dengan sistem. Terdapat tiga pihak utama, yaitu Admin, Pemilik Kos, dan Penghuni Kos.
+Diagram Activity menggambarkan urutan aktivitas dalam proses pembayaran pada Sistem Informasi Manajemen Kos, mulai dari awal hingga proses selesai.
 
-- **Admin:** Bertugas mengelola data pengguna, kamar, penghuni, pembayaran, dan laporan.
-- **Pemilik Kos:** Dapat melihat informasi kamar, penghuni, pembayaran, dan laporan kos.
-- **Penghuni Kos:** Dapat melihat informasi kamar, tagihan, serta mengirimkan konfirmasi pembayaran.
+Proses dimulai ketika penghuni membuka aplikasi dan melakukan login. Sistem kemudian memeriksa username dan password yang dimasukkan. Jika data tidak valid, penghuni diminta untuk melakukan login kembali. Jika valid, penghuni diarahkan ke halaman dashboard.
 
-Diagram ini menunjukkan hubungan antara pengguna dengan sistem serta membantu menjelaskan batasan dan fungsi utama sistem.
+Selanjutnya, penghuni melihat tagihan, melakukan pembayaran, dan mengunggah bukti pembayaran. Admin kemudian memeriksa bukti pembayaran tersebut.
+
+- Jika bukti pembayaran tidak valid, penghuni diminta mengirimkan bukti pembayaran kembali.
+- Jika bukti pembayaran valid, admin memperbarui status pembayaran menjadi lunas.
+
+Diagram ini membantu menjelaskan tahapan proses pembayaran dan keputusan yang terjadi selama aktivitas berlangsung.
