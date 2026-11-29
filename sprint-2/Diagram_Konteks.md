@@ -1,6 +1,6 @@
 <div align="center">
 
-# ✦ DIAGRAM KONTEKS — SPRINT 2 ✦
+# ✦ DIAGRAM KONTEKS  ✦
 
 <img src="https://img.shields.io/badge/SPRINT%202-CONTEXT%20DIAGRAM-7B4B94?style=for-the-badge">
 <img src="https://img.shields.io/badge/KELOMPOK%207-INFORMATIKA%20UNSAM-C9A0DC?style=for-the-badge">
