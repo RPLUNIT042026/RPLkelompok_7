@@ -1,6 +1,6 @@
 <div align="center">
 
-# ✦ DIAGRAM ACTIVITY  ✦
+# ✦ DIAGRAM ACTIVITY — SPRINT 2 ✦
 
 <img src="https://img.shields.io/badge/SPRINT%202-ACTIVITY%20DIAGRAM-7B4B94?style=for-the-badge">
 <img src="https://img.shields.io/badge/KELOMPOK%207-INFORMATIKA%20UNSAM-C9A0DC?style=for-the-badge">
@@ -12,20 +12,9 @@
 
 ---
 
-## 🟣  DIAGRAM ALUR AKTIVITAS
+## 🟣 01. DIAGRAM ALUR AKTIVITAS
 
 ```mermaid
----
-config:
-  theme: base
-  themeVariables:
-    primaryColor: "#F6EFFB"
-    primaryTextColor: "#3B1E4E"
-    primaryBorderColor: "#7B4B94"
-    lineColor: "#7B4B94"
-    secondaryColor: "#FDF7E7"
-    tertiaryColor: "#EFE4F7"
----
 flowchart TD
     A([Mulai]) --> B[Pengguna Membuka Sistem]
     B --> C[Memasukkan Username dan Password]
@@ -49,8 +38,11 @@ flowchart TD
     N --> O[Sistem Memperbarui Status Pembayaran]
     O --> P[Penghuni Melihat Status Lunas]
     P --> Q([Selesai])
+```
 
-## Penjelasan Diagram Activity
+---
+
+## 🟣 02. PENJELASAN DIAGRAM ACTIVITY
 
 Diagram Activity menggambarkan urutan aktivitas dalam proses pembayaran pada Sistem Informasi Manajemen Kos, mulai dari awal hingga proses selesai.
 
@@ -63,7 +55,7 @@ Selanjutnya, penghuni melihat tagihan, melakukan pembayaran, dan mengunggah bukt
 
 Diagram ini membantu menjelaskan tahapan proses pembayaran dan keputusan yang terjadi selama aktivitas berlangsung.
 
-### Rincian Fase Alur Aktivitas
+### 🔹 Rincian Fase Alur Aktivitas
 
 | Fase | Pelaku / Komponen | Rincian Proses |
 | :--- | :--- | :--- |
@@ -71,7 +63,7 @@ Diagram ini membantu menjelaskan tahapan proses pembayaran dan keputusan yang te
 | **Transaksi Tagihan** | Penghuni | Penghuni memilih menu tagihan, melihat tagihan kos, melakukan pembayaran, lalu mengirim bukti pembayaran. |
 | **Verifikasi & Pelunasan** | Admin & Sistem | Admin memeriksa bukti pembayaran; jika tidak valid maka ditolak dan kembali ke pembayaran, sedangkan jika valid maka dikonfirmasi, status diperbarui menjadi lunas, dan penghuni melihat status lunas hingga selesai. |
 
-### Titik Keputusan (*Decision Node*)
+### 🔸 Titik Keputusan (*Decision Node*)
 
 - **Login Berhasil?**
   - **Tidak:** Sistem menampilkan pesan kesalahan dan mengarahkan penghuni kembali mengisi *username* dan *password*.
@@ -80,10 +72,20 @@ Diagram ini membantu menjelaskan tahapan proses pembayaran dan keputusan yang te
   - **Tidak:** Admin menolak pembayaran dan penghuni kembali melakukan pembayaran.
   - **Ya:** Admin mengonfirmasi pembayaran, sistem memperbarui status pembayaran, lalu penghuni melihat status lunas hingga proses selesai.
 
-### Urutan Langkah Aktivitas
+### 🟡 Urutan Langkah Aktivitas
 
 1. Proses dimulai (**Mulai**) ketika pengguna/penghuni membuka sistem dan memasukkan *username* serta *password*.
 2. Sistem memeriksa apakah login berhasil; jika tidak, sistem menampilkan pesan kesalahan dan mengembalikan alur ke pengisian *username* dan *password*, sedangkan jika ya, penghuni masuk ke *dashboard*.
 3. Penghuni memilih menu tagihan, melihat tagihan kos, melakukan pembayaran, dan mengirim bukti pembayaran.
 4. Admin memeriksa pembayaran dan mengevaluasi apakah pembayaran valid; jika tidak, admin menolak pembayaran dan kembali ke tahap pembayaran, sedangkan jika ya, admin mengonfirmasi pembayaran.
 5. Sistem memperbarui status pembayaran, penghuni melihat status lunas, dan alur diakhiri (**Selesai**).
+
+---
+
+<div align="center">
+
+### ONE TEAM. ONE PROJECT. ONE VISION.
+
+**KELOMPOK 7 • INFORMATIKA UNSAM • 2026**
+
+</div>
