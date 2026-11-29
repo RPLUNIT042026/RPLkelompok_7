@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="../assets/logo.png" width="110">
+<img src="../assest/logo.png" width="110">
 
 # ✦ PROJECT PROFILE ✦
 
