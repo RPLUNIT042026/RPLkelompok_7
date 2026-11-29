@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="logo.png" width="110">
+<img src="../assets/logo.png" width="110">
 
 # ✦ PROJECT PROFILE ✦
 
@@ -14,7 +14,7 @@
 
 <br><br>
 
-<a href="README.md">⌂ HOME</a> •
+<a href="PROFILE_KELOMPOK.md">← PROFILE KELOMPOK</a>
 <a href="PROJECT_CHARTER.md">PROJECT CHARTER →</a>
 
 </div>
@@ -238,13 +238,13 @@ Kelompok 7
 
 <div align="center">
 
-<img src="logo.png" width="85">
+<img src="../assest/logo.png" width="85">
 
 ### DEVELOP • COLLABORATE • INNOVATE
 
 **KELOMPOK 7 • INFORMATIKA UNSAM • 2026**
 
-<a href="README.md">← BACK TO HOME</a> •
+<a href="PROFILE_KELOMPOK.md">← PROFILE KELOMPOK</a>
 <a href="PROJECT_CHARTER.md">PROJECT CHARTER →</a>
 
 </div>
