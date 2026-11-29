@@ -14,7 +14,6 @@
 
 <br>
 
-<a href="README.md">⌂ HOME</a> •
 <a href="PROJECT_PROFILE.md">PROJECT PROFILE</a> •
 <a href="PROJECT_CHARTER.md">PROJECT CHARTER →</a>
 
