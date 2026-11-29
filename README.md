@@ -1,33 +1,41 @@
-# RPLkelompok_7
-sistem-informasi-manajemen-kos
 <div align="center">
 
-<img src="Banner Futuristik Profil Project Kelompok 7.png" width="100%" alt="Banner Kelompok 7">
+<img src="../assest/Banner Futuristik Profil Project Kelompok 7.png" width="100%" alt="Banner Kelompok 7">
 
 <br>
 
-<img src="logo.png" width="125" alt="logo.png">
+<img src="../assest/logo.png" width="125" alt="logo.png">
 
 <h1>SISTEM INFORMASI MANAJEMEN KOS</h1>
 
-<h3>KELOMPOK 7 | REKAYASA PERANGKAT LUNAK</h3>
-<h3>KELOMPOK 7</h3>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:4A285C,50:7B4B94,100:D6A84F&height=42&section=header&text=%E2%9C%A6%20KELOMPOK%207%20%E2%9C%A6&fontSize=17&fontColor=FFFFFF&fontAlignY=62" width="320" alt="Kelompok 7">
 
-<p><b>MATA KULIAH</b><br>
-Rekayasa Perangkat Lunak</p>
+<br><br>
 
-<p><b>DOSEN PENGAMPU</b><br>
-Cut Alna Fadhillah, S.Kom., M.Sc.</p>
+| MATA KULIAH | DOSEN PENGAMPU |
+|:---:|:---:|
+| **Rekayasa Perangkat Lunak** | **Cut Alna Fadhillah, S.Kom., M.Sc.** |
 
-<p><b>Kelola Kos Lebih Mudah, Praktis dan Modern</b></p>
+<br>
 
-<img src="https://readme-typing-svg.demolab.com?font=Georgia&weight=600&size=18&pause=1000&color=C9A0DC&center=true&vCenter=true&width=650&lines=DEVELOP+%E2%80%A2+COLLABORATE+%E2%80%A2+INNOVATE;Building+Digital+Solutions+Together;One+Team+One+Vision" alt="Typing Animation">
+<img src="https://img.shields.io/badge/KELOLA%20KOS-LEBIH%20MUDAH-7B4B94?style=for-the-badge">
+<img src="https://img.shields.io/badge/PRAKTIS-TERSTRUKTUR-C9A0DC?style=for-the-badge">
+<img src="https://img.shields.io/badge/MODERN-WEB%20SYSTEM-D6A84F?style=for-the-badge">
+
+<br><br>
+
+<img src="https://readme-typing-svg.demolab.com?font=Georgia&weight=700&size=18&pause=1000&color=D6A84F&center=true&vCenter=true&repeat=true&width=640&lines=Kelola+Kos+Lebih+Mudah%2C+Praktis+dan+Modern;ONE+TEAM.+ONE+PROJECT.+ONE+VISION." alt="Tagline Typing Animation">
+
+<br><br>
+
+<img src="https://readme-typing-svg.demolab.com?font=Georgia&weight=700&size=19&pause=1000&color=C9A0DC&center=true&vCenter=true&repeat=true&width=680&lines=ONE+TEAM.+ONE+PROJECT.+ONE+VISION.;DEVELOP+%E2%80%A2+COLLABORATE+%E2%80%A2+INNOVATE;Sprint+1+%E2%80%A2+Sprint+2+%E2%80%A2+Re-Match;Sistem+Informasi+Manajemen+Kos+Berbasis+Web" alt="Typing Animation">
 
 <br><br>
 
 <img src="https://img.shields.io/badge/PROJECT-2026-C9A0DC?style=for-the-badge">
+<img src="https://img.shields.io/badge/SPRINT%201%20%26%202-COMPLETED-7B4B94?style=for-the-badge">
 <img src="https://img.shields.io/badge/STATUS-IN%20DEVELOPMENT-6C9A8B?style=for-the-badge">
-<img src="https://img.shields.io/badge/TEAM-07-9873B9?style=for-the-badge">
+<img src="https://img.shields.io/badge/TEAM-07-D6A84F?style=for-the-badge">
 
 <br><br>
 
@@ -49,11 +57,27 @@ Cut Alna Fadhillah, S.Kom., M.Sc.</p>
 
 *Transforming Traditional Boarding House Management into a Digital Experience.*
 
+<br>
+
+<img src="https://img.shields.io/badge/WEB%20APP-LARAVEL%20%26%20MYSQL-7B4B94?style=for-the-badge">
+<img src="https://img.shields.io/badge/MANAJEMEN%20KOS-TERSTRUKTUR-C9A0DC?style=for-the-badge">
+<img src="https://img.shields.io/badge/ONE%20TEAM%20%E2%80%A2%20ONE%20PROJECT%20%E2%80%A2%20ONE%20VISION-D6A84F?style=for-the-badge">
+
 </div>
 
-Sistem Informasi Manajemen Kos merupakan proyek pengembangan aplikasi berbasis web yang dirancang untuk membantu pemilik kos dalam mengelola data kamar, penghuni, pembayaran, dan informasi kos secara lebih mudah, cepat, dan terstruktur.
+<br>
 
-Proyek ini dikembangkan oleh Kelompok 7 sebagai bagian dari mata kuliah Rekayasa Perangkat Lunak, Program Studi Informatika, Universitas Samudera.
+> **🟣 Ringkasan Proyek**
+>
+> **Sistem Informasi Manajemen Kos** merupakan proyek pengembangan aplikasi berbasis web yang dirancang untuk membantu pemilik kos dalam mengelola data kamar, penghuni, pembayaran, dan informasi kos secara lebih mudah, cepat, dan terstruktur.
+>
+> Proyek ini dikembangkan oleh **Kelompok 7** sebagai bagian dari mata kuliah **Rekayasa Perangkat Lunak**, **Program Studi Informatika**, **Universitas Samudera**.
+
+| 🟣 FOKUS PENGEMBANGAN | 🟡 NILAI UTAMA |
+|:---|:---|
+| Pengelolaan data kamar & ketersediaan | Proses lebih cepat, rapi & terpusat |
+| Pencatatan data penghuni & tagihan | Meminimalkan rekap manual yang rawan keliru |
+| Validasi pembayaran & pelaporan kos | Transparan, praktis & modern |
 
 ---
 
@@ -64,6 +88,8 @@ Proyek ini dikembangkan oleh Kelompok 7 sebagai bagian dari mata kuliah Rekayasa
 *Four Minds, One Mission.*
 
 <img src="https://img.shields.io/badge/TEAM%20MEMBERS-04-8B668F?style=flat-square">
+<img src="https://img.shields.io/badge/ONE%20TEAM-ONE%20PROJECT-7B4B94?style=flat-square">
+<img src="https://img.shields.io/badge/ONE%20VISION-2026-D6A84F?style=flat-square">
 
 </div>
 
@@ -71,7 +97,9 @@ Proyek ini dikembangkan oleh Kelompok 7 sebagai bagian dari mata kuliah Rekayasa
 <tr>
 <td align="center" width="50%">
 
-<img src="https://github.com/pendisupendi462-rgb.png?size=100" width="85" alt="Supendi">
+<a href="https://github.com/pendisupendi462-rgb">
+  <img src="../assest/supendi.jpeg" width="95" alt="Supendi">
+</a>
 
 **SUPENDI**
 
@@ -84,7 +112,9 @@ Proyek ini dikembangkan oleh Kelompok 7 sebagai bagian dari mata kuliah Rekayasa
 </td>
 <td align="center" width="50%">
 
-<img src="https://github.com/difahani21-ux.png?size=100" width="85" alt="Difa Hani Sakila">
+<a href="https://github.com/difahani21-ux">
+  <img src="../assest/difa.jpeg" width="95" alt="Difa Hani Sakila">
+</a>
 
 **DIFA HANI SAKILA**
 
@@ -96,11 +126,12 @@ Proyek ini dikembangkan oleh Kelompok 7 sebagai bagian dari mata kuliah Rekayasa
 
 </td>
 </tr>
-
 <tr>
 <td align="center" width="50%">
 
-<img src="https://github.com/mardatila1013-svg.png?size=100" width="85" alt="Mardhatilla">
+<a href="https://github.com/mardatila1013-svg">
+  <img src="../assest/tila.jpeg" width="95" alt="Mardhatilla">
+</a>
 
 **MARDHATILLA**
 
@@ -113,7 +144,9 @@ Proyek ini dikembangkan oleh Kelompok 7 sebagai bagian dari mata kuliah Rekayasa
 </td>
 <td align="center" width="50%">
 
-<img src="https://github.com/ranealda.png?size=100" width="85" alt="Ridho Agung Sadiva">
+<a href="https://github.com/ranealda">
+  <img src="../assest/ridho.jpeg" width="95" alt="Ridho Agung Sadiva">
+</a>
 
 **RIDHO AGUNG SADIVA**
 
@@ -129,7 +162,7 @@ Proyek ini dikembangkan oleh Kelompok 7 sebagai bagian dari mata kuliah Rekayasa
 
 <div align="center">
 
-<sub>DEVELOP • COLLABORATE • INNOVATE</sub>
+<sub>ONE TEAM. ONE PROJECT. ONE VISION. • DEVELOP • COLLABORATE • INNOVATE</sub>
 
 </div>
 
@@ -137,18 +170,113 @@ Proyek ini dikembangkan oleh Kelompok 7 sebagai bagian dari mata kuliah Rekayasa
 
 <div align="center">
 
-## ✦ PROJECT DOCUMENTATION ✦
-
-| DOCUMENT | DESCRIPTION |
-|:---:|:---|
-| <a href="PROJECT_PROFILE.md">PROJECT PROFILE</a> | Identitas, tujuan, fitur, dan teknologi proyek |
-| <a href="PROJECT_CHARTER.md">PROJECT CHARTER</a> | Latar belakang, ruang lingkup, tim, dan rencana proyek |
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:4A285C,50:7B4B94,100:D6A84F&height=90&section=header&text=%E2%9C%A6%20SPRINT%201%20%E2%9C%A6&fontSize=24&fontColor=FFFFFF&fontAlignY=52" width="100%" alt="Sprint 1 Header">
 
 <br>
 
-<img src="logo.png" width="75" alt="Logo Kelompok 7">
+<table width="100%">
+<tr>
+<td width="50%" align="center" valign="top">
 
-### MORE THAN JUST A TEAM
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:4A285C,100:7B4B94&height=6" width="100%">
+
+<a href="PROJECT_PROFILE.md"><b>📄 Project Profile</b></a><br>
+<sub><i>profil & fitur sistem</i></sub><br><br>
+`Identitas` • `Fitur` • `Laravel & MySQL`
+
+</td>
+<td width="50%" align="center" valign="top">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:7B4B94,100:D6A84F&height=6" width="100%">
+
+<a href="PROJECT_CHARTER.md"><b>📜 Project Charter</b></a><br>
+<sub><i>ruang lingkup & tim</i></sub><br><br>
+`Latar Belakang` • `Peran Tim` • `Rencana`
+
+</td>
+</tr>
+</table>
+
+</div>
+
+---
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:4A285C,50:7B4B94,100:D6A84F&height=95&section=header&text=%E2%9C%A6%20SPRINT%202%20%E2%9C%A6&fontSize=24&fontColor=FFFFFF&fontAlignY=52" width="100%" alt="Sprint 2 Header">
+
+<br>
+
+<table width="100%">
+<tr>
+<td width="33.33%" align="center" valign="top">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:4A285C,100:7B4B94&height=6" width="100%">
+
+<a href="DIAGRAM_KONTEKS.md"><b>🗺️ Diagram Konteks</b></a><br>
+<sub><i>batas & aliran data</i></sub><br><br>
+`Admin` `Pemilik` `Penghuni` ⇄ `Sistem`
+
+</td>
+<td width="33.33%" align="center" valign="top">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:7B4B94,100:C9A0DC&height=6" width="100%">
+
+<a href="DIAGRAM_USE_CASE.md"><b>🧩 Diagram Use Case</b></a><br>
+<sub><i>aktor & hak akses</i></sub><br><br>
+`UC1–UC10` • `Kamar` • `Tagihan` • `Validasi`
+
+</td>
+<td width="33.33%" align="center" valign="top">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:C9A0DC,100:D6A84F&height=6" width="100%">
+
+<a href="DIAGRAM_ACTIVITY.md"><b>🔄 Diagram Activity</b></a><br>
+<sub><i>alur proses & keputusan</i></sub><br><br>
+`Login` → `Bukti Bayar` → `Validasi` → `Lunas`
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center" valign="top">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:8B668F,100:4A285C&height=6" width="100%">
+
+<a href="DIAGRAM_SEQUENCE.md"><b>🔗 Diagram Sequence</b></a><br>
+<sub><i>interaksi komponen</i></sub><br><br>
+`Penghuni` → `Web` → `DB` ← `Admin`
+
+</td>
+<td width="33.33%" align="center" valign="top">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:7B4B94,100:D6A84F&height=6" width="100%">
+
+<a href="DIAGRAM_DEVELOPMENT.md"><b>⚙️ Diagram Development</b></a><br>
+<sub><i>lingkungan & runtime</i></sub><br><br>
+`VS Code` → `GitHub` → `Laravel` → `MySQL`
+
+</td>
+<td width="33.33%" align="center" valign="top">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:D6A84F,100:7B4B94&height=6" width="100%">
+
+<a href="RENCANA_MOCKUP.md"><b>🎨 Rencana Mockup</b></a><br>
+<sub><i>rancangan antarmuka</i></sub><br><br>
+`Login` • `Dashboard` • `Kamar` • `Laporan`
+
+</td>
+</tr>
+</table>
+
+</div>
+
+---
+
+<div align="center">
+
+<img src="../assest/logo.png" width="75" alt="Logo Kelompok 7">
+
+### ONE TEAM. ONE PROJECT. ONE VISION.
 
 *We bring different skills together to create something meaningful.*
 
