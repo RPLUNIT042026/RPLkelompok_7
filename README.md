@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="../assest/Banner Futuristik Profil Project Kelompok 7.png" width="100%" alt="Banner Kelompok 7">
+<img src="assest/Banner Futuristik Profil Project Kelompok 7.png" width="100%" alt="Banner Kelompok 7">
 
 <br>
 
-<img src="../assest/logo.png" width="125" alt="logo.png">
+<img src="assest/logo.png" width="125" alt="logo.png">
 
 <h1>SISTEM INFORMASI MANAJEMEN KOS</h1>
 
@@ -98,7 +98,7 @@
 <td align="center" width="50%">
 
 <a href="https://github.com/pendisupendi462-rgb">
-  <img src="../assest/supendi.jpeg" width="95" alt="Supendi">
+  <img src="assest/supendi.jpeg" width="95" alt="Supendi">
 </a>
 
 **SUPENDI**
@@ -113,7 +113,7 @@
 <td align="center" width="50%">
 
 <a href="https://github.com/difahani21-ux">
-  <img src="../assest/difa.jpeg" width="95" alt="Difa Hani Sakila">
+  <img src="assest/difa.jpeg" width="95" alt="Difa Hani Sakila">
 </a>
 
 **DIFA HANI SAKILA**
@@ -130,7 +130,7 @@
 <td align="center" width="50%">
 
 <a href="https://github.com/mardatila1013-svg">
-  <img src="../assest/tila.jpeg" width="95" alt="Mardhatilla">
+  <img src="assest/tila.jpeg" width="95" alt="Mardhatilla">
 </a>
 
 **MARDHATILLA**
@@ -145,7 +145,7 @@
 <td align="center" width="50%">
 
 <a href="https://github.com/ranealda">
-  <img src="../assest/ridho.jpeg" width="95" alt="Ridho Agung Sadiva">
+  <img src="assest/ridho.jpeg" width="95" alt="Ridho Agung Sadiva">
 </a>
 
 **RIDHO AGUNG SADIVA**
@@ -274,7 +274,7 @@
 
 <div align="center">
 
-<img src="../assest/logo.png" width="75" alt="Logo Kelompok 7">
+<img src="assest/logo.png" width="75" alt="Logo Kelompok 7">
 
 ### ONE TEAM. ONE PROJECT. ONE VISION.
 
