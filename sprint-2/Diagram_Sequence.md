@@ -1,8 +1,18 @@
-# DIAGRAM SEQUENCE
-## SISTEM INFORMASI MANAJEMEN KOS
-### KELOMPOK 7
+<div align="center">
 
-Diagram Sequence menggambarkan urutan interaksi antara penghuni, aplikasi web, database, dan admin dalam proses pembayaran kos.
+# ✦ DIAGRAM SEQUENCE ✦
+
+<img src="https://img.shields.io/badge/SPRINT%202-SEQUENCE%20DIAGRAM-7B4B94?style=for-the-badge">
+<img src="https://img.shields.io/badge/KELOMPOK%207-INFORMATIKA%20UNSAM-C9A0DC?style=for-the-badge">
+<img src="https://img.shields.io/badge/SIM%20KOS-WEB%20APP-D6A84F?style=for-the-badge">
+
+*Urutan Interaksi Penghuni, Aplikasi Web, Database, dan Admin dalam Proses Pembayaran*
+
+</div>
+
+---
+
+## 🟣 01. DIAGRAM ALUR SEKUENS INTERAKSI
 
 ```mermaid
 sequenceDiagram
@@ -32,7 +42,9 @@ sequenceDiagram
     A-->>P: Menampilkan status pembayaran
 ```
 
-## Penjelasan Diagram Sequence
+---
+
+## 🟣 02. PENJELASAN DIAGRAM SEQUENCE
 
 Diagram Sequence menggambarkan urutan komunikasi dan pertukaran pesan antara pengguna dengan komponen sistem berdasarkan waktu.
 
@@ -46,3 +58,36 @@ Terdapat empat komponen utama:
 Proses dimulai ketika penghuni login melalui aplikasi web. Aplikasi memeriksa data pengguna melalui database. Setelah berhasil masuk, penghuni dapat melihat tagihan dan mengunggah bukti pembayaran. Selanjutnya, admin memeriksa bukti tersebut. Jika pembayaran valid, status pembayaran diperbarui di dalam database.
 
 Diagram ini menjelaskan bagaimana setiap komponen saling berkomunikasi untuk menjalankan proses pembayaran.
+
+### 🔹 Matriks Urutan Pesan per Skenario
+
+| Skenario | Pengirim → Penerima | Pertukaran Pesan Utama |
+| :--- | :--- | :--- |
+| **1. Autentikasi Login** | `Penghuni` → `Aplikasi Web` → `Database` | Penghuni *Login*, aplikasi *Memeriksa akun* ke database, menerima *Hasil validasi*, lalu *Menampilkan dashboard* ke penghuni. |
+| **2. Peninjauan Tagihan** | `Penghuni` → `Aplikasi Web` → `Database` | Penghuni *Membuka menu tagihan*, aplikasi *Meminta data tagihan*, menerima *Mengirim data tagihan*, lalu *Menampilkan tagihan*. |
+| **3. Unggah Bukti Bayar** | `Penghuni` → `Aplikasi Web` → `Database` → `Admin` | Penghuni *Mengirim bukti pembayaran*, aplikasi *Menyimpan bukti pembayaran*, mendapat *Konfirmasi penyimpanan*, dan mengirim *Notifikasi pembayaran baru* ke admin. |
+| **4. Konfirmasi & Status** | `Admin` → `Aplikasi Web` → `Database` → `Penghuni` | Admin *Memeriksa pembayaran*, aplikasi *Memperbarui status pembayaran*, mendapat *Status berhasil diperbarui*, lalu *Menampilkan status pembayaran* ke penghuni. |
+
+### 🔸 Peran Tiap Partisipan dalam Sekuens
+
+- **Penghuni (`actor P`):** Memulai interaksi autentikasi, mengecek tagihan, mengirim bukti pembayaran, dan menerima pembaruan status pembayaran.
+- **Aplikasi Web (`participant A`):** Menjadi perantara utama yang memproses permintaan, berinteraksi dengan database, mengirim notifikasi ke admin, dan menampilkan respons ke pengguna.
+- **Database (`participant D`):** Menyediakan data validasi akun serta data tagihan, menyimpan bukti pembayaran, dan memperbarui status pembayaran.
+- **Admin (`actor AD`):** Menerima pemberitahuan pembayaran baru, memeriksa pembayaran, dan memicu pembaruan status pembayaran melalui aplikasi web.
+
+### 🟡 Rincian Kronologi Interaksi (`Lifeline`)
+
+1. **Penghuni** melakukan **Login** ke **Aplikasi Web**, kemudian **Aplikasi Web** **Memeriksa akun** ke **Database**, menerima **Hasil validasi**, dan **Menampilkan dashboard** kepada **Penghuni**.
+2. **Penghuni** **Membuka menu tagihan**, **Aplikasi Web** **Meminta data tagihan** ke **Database**, menerima **Mengirim data tagihan**, lalu **Menampilkan tagihan** kepada **Penghuni**.
+3. **Penghuni** **Mengirim bukti pembayaran** ke **Aplikasi Web**, **Aplikasi Web** **Menyimpan bukti pembayaran** ke **Database**, menerima **Konfirmasi penyimpanan**, dan mengirimkan **Notifikasi pembayaran baru** kepada **Admin**.
+4. **Admin** **Memeriksa pembayaran** melalui **Aplikasi Web**, **Aplikasi Web** **Memperbarui status pembayaran** di **Database**, menerima **Status berhasil diperbarui**, dan **Menampilkan status pembayaran** kepada **Penghuni**.
+
+---
+
+<div align="center">
+
+### ONE TEAM. ONE PROJECT. ONE VISION.
+
+**KELOMPOK 7 • INFORMATIKA UNSAM • 2026**
+
+</div>
