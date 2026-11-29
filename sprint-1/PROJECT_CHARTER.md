@@ -15,7 +15,7 @@
 <br><br>
 
 <a href="PROFILE_KELOMPOK.md">← PROFILE KELOMPOK</a>
-<a href="PROJECT_PROFILE.md">→ PROJECT PROFILE</a>
+<a href="PROJECT_PROFILE.md"> PROJECT PROFILE→</a>
 
 </div>
 
@@ -216,6 +216,6 @@ Dengan adanya Project Charter ini, seluruh anggota kelompok menyatakan memahami 
 <br>
 
 <a href="PROFILE_KELOMPOK.md">← PROFILE KELOMPOK</a>
-<a href="PROJECT_PROFILE.md">→ PROJECT PROFILE</a>
+<a href="PROJECT_PROFILE.md"> PROJECT PROFILE→</a>
 
 </div>
