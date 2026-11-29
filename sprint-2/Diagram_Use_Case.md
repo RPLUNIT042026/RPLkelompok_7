@@ -1,6 +1,6 @@
 <div align="center">
 
-# ✦ DIAGRAM USE CASE — SPRINT 2 ✦
+# ✦ DIAGRAM USE CASE ✦
 
 <img src="https://img.shields.io/badge/SPRINT%202-USE%20CASE%20DIAGRAM-7B4B94?style=for-the-badge">
 <img src="https://img.shields.io/badge/KELOMPOK%207-INFORMATIKA%20UNSAM-C9A0DC?style=for-the-badge">
