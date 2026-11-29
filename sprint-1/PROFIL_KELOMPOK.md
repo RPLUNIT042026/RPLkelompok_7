@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assest/logo.png" width="110">
+<img src="../assest/logo.png" width="110">
 
 # ✦ TEAM PROFILE ✦
 
@@ -27,7 +27,7 @@
 <tr>
 <td align="center"  valign="top">
 
-<img src="assest/supendi.jpeg" width="120" alt="Foto Supendi">
+<img src="../assest/supendi.jpeg" width="120" alt="Foto Supendi">
 
 ### 👑 Supendi
 `24054119` • **Ketua Kelompok**
@@ -35,7 +35,7 @@
 </td>
 <td align="center"  valign="top">
 
-<img src="assest/difa.jpeg" width="120" alt="Foto Difa Hani Sakila">
+<img src="../assest/difa.jpeg" width="120" alt="Foto Difa Hani Sakila">
 
 ### 📝 Difa Hani Sakila
 `250504130` • **Sekretaris**
@@ -45,7 +45,7 @@
 <tr>
 <td align="center" valign="top">
 
-<img src="assest/tila.jpeg" width="120" alt="Foto Mardhatilla">
+<img src="../assest/tila.jpeg" width="120" alt="Foto Mardhatilla">
 
 ### 💻 Mardhatilla
 `250504131` • **Programmer**
@@ -53,7 +53,7 @@
 </td>
 <td align="center" valign="top">
 
-<img src="assest/ridho.jpeg" width="120" alt="Foto Ridho Agung Sadiva">
+<img src="../assest/ridho.jpeg" width="120" alt="Foto Ridho Agung Sadiva">
 
 ### 🎨 Ridho Agung Sadiva
 `240504117` • **UI/UX Designer**
@@ -100,7 +100,7 @@
 
 <div align="center">
 
-<img src="assest/logo.png" width="100">
+<img src="../assest/logo.png" width="100">
 
 ### ONE TEAM. ONE PROJECT. ONE VISION.
 
