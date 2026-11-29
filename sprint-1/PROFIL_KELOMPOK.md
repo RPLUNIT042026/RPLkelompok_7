@@ -28,7 +28,7 @@
 <tr>
 <td align="center" width="50%" valign="top">
 
-<img src="assets/team/supendi.jpg" width="120" alt="Foto Supendi">
+<img src="supendi.jpeg" width="120" alt="Foto Supendi">
 
 ### 👑 Supendi
 `24054119` • **Ketua Kelompok**
@@ -54,7 +54,7 @@
 </td>
 <td align="center" valign="top">
 
-<img src="assets/team/ridho.jpg" width="120" alt="Foto Ridho Agung Sadiva">
+<img src="ridho.jpeg" width="120" alt="Foto Ridho Agung Sadiva">
 
 ### 🎨 Ridho Agung Sadiva
 `240504117` • **UI/UX Designer**
