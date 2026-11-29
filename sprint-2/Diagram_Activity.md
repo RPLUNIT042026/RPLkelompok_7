@@ -1,8 +1,35 @@
-# DIAGRAM ACTIVITY
-## SISTEM INFORMASI MANAJEMEN KOS
-### KELOMPOK 7
+<div align="center">
 
-Diagram Activity menggambarkan alur aktivitas pengguna dalam menggunakan Sistem Informasi Manajemen Kos, mulai dari login hingga proses pembayaran kos selesai.
+<img src="logo.png" width="110">
+
+# ✦ DIAGRAM ACTIVITY ✦
+
+<img src="https://img.shields.io/badge/UML%20ACTIVITY-PAYMENT%20FLOW-7B4B94?style=for-the-badge">
+<img src="https://img.shields.io/badge/SIM%20KOS-WEB%20APP-C9A0DC?style=for-the-badge">
+<img src="https://img.shields.io/badge/KELOMPOK%207-INFORMATIKA%20UNSAM-D6A84F?style=for-the-badge">
+
+<br>
+
+*Alur Aktivitas Pengguna & Verifikasi Pembayaran Sewa Kos.*
+
+<br><br>
+
+<a href="README.md">⌂ HOME</a> •
+<a href="PROJECT_PROFILE.md">PROJECT PROFILE</a> •
+<a href="PROJECT_CHARTER.md">PROJECT CHARTER</a> •
+<a href="TEAM_PROFILE.md">TEAM PROFILE →</a>
+
+</div>
+
+---
+
+## 🟣 01. GAMBARAN UMUM ALUR AKTIVITAS
+
+Diagram Activity ini memetakan alur kerja proses pembayaran sewa kos pada **Sistem Informasi Manajemen Kos**, mulai dari gerbang masuk (*login*) penghuni hingga konfirmasi status **Lunas** oleh sistem dan admin.
+
+---
+
+## 🟡 02. VISUALISASI DIAGRAM ACTIVITY
 
 ```mermaid
 flowchart TD
@@ -28,16 +55,3 @@ flowchart TD
     N --> O[Sistem Memperbarui Status Pembayaran]
     O --> P[Penghuni Melihat Status Lunas]
     P --> Q([Selesai])
-```
-## Penjelasan Diagram Activity
-
-Diagram Activity menggambarkan urutan aktivitas dalam proses pembayaran pada Sistem Informasi Manajemen Kos, mulai dari awal hingga proses selesai.
-
-Proses dimulai ketika penghuni membuka aplikasi dan melakukan login. Sistem kemudian memeriksa username dan password yang dimasukkan. Jika data tidak valid, penghuni diminta untuk melakukan login kembali. Jika valid, penghuni diarahkan ke halaman dashboard.
-
-Selanjutnya, penghuni melihat tagihan, melakukan pembayaran, dan mengunggah bukti pembayaran. Admin kemudian memeriksa bukti pembayaran tersebut.
-
-- Jika bukti pembayaran tidak valid, penghuni diminta mengirimkan bukti pembayaran kembali.
-- Jika bukti pembayaran valid, admin memperbarui status pembayaran menjadi lunas.
-
-Diagram ini membantu menjelaskan tahapan proses pembayaran dan keputusan yang terjadi selama aktivitas berlangsung.
