@@ -36,7 +36,7 @@
 </td>
 <td align="center" width="50%" valign="top">
 
-<img src="assets/team/difa.jpg" width="120" alt="Foto Difa Hani Sakila">
+<img src="assets/team/difa.jpeg" width="120" alt="Foto Difa Hani Sakila">
 
 ### 📝 Difa Hani Sakila
 `250504130` • **Sekretaris**
@@ -46,7 +46,7 @@
 <tr>
 <td align="center" valign="top">
 
-<img src="assets/team/mardhatilla.jpg" width="120" alt="Foto Mardhatilla">
+<img src="assets/team/tila.jpeg" width="120" alt="Foto Mardhatilla">
 
 ### 💻 Mardhatilla
 `250504131` • **Programmer**
