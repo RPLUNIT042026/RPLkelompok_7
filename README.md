@@ -213,7 +213,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:4A285C,100:7B4B94&height=6" width="100%">
 
-<a href="DIAGRAM_KONTEKS.md"><b>🗺️ Diagram Konteks</b></a><br>
+<a href="sprint-2/DIAGRAM_KONTEKS.md"><b>🗺️ Diagram Konteks</b></a><br>
 <sub><i>batas & aliran data</i></sub><br><br>
 `Admin` `Pemilik` `Penghuni` ⇄ `Sistem`
 
@@ -222,7 +222,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:7B4B94,100:C9A0DC&height=6" width="100%">
 
-<a href="DIAGRAM_USE_CASE.md"><b>🧩 Diagram Use Case</b></a><br>
+<a href="sprint-2/DIAGRAM_USE_CASE.md"><b>🧩 Diagram Use Case</b></a><br>
 <sub><i>aktor & hak akses</i></sub><br><br>
 `UC1–UC10` • `Kamar` • `Tagihan` • `Validasi`
 
@@ -231,7 +231,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:C9A0DC,100:D6A84F&height=6" width="100%">
 
-<a href="DIAGRAM_ACTIVITY.md"><b>🔄 Diagram Activity</b></a><br>
+<a href="sprint-2/Diagram_Activity.md"><b>🔄 Diagram Activity</b></a><br>
 <sub><i>alur proses & keputusan</i></sub><br><br>
 `Login` → `Bukti Bayar` → `Validasi` → `Lunas`
 
@@ -242,7 +242,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:8B668F,100:4A285C&height=6" width="100%">
 
-<a href="DIAGRAM_SEQUENCE.md"><b>🔗 Diagram Sequence</b></a><br>
+<a href="sprint-2/DIAGRAM_SEQUENCE.md"><b>🔗 Diagram Sequence</b></a><br>
 <sub><i>interaksi komponen</i></sub><br><br>
 `Penghuni` → `Web` → `DB` ← `Admin`
 
@@ -251,7 +251,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:7B4B94,100:D6A84F&height=6" width="100%">
 
-<a href="DIAGRAM_DEVELOPMENT.md"><b>⚙️ Diagram Development</b></a><br>
+<a href="sprint-2/DIAGRAM_DEVELOPMENT.md"><b>⚙️ Diagram Development</b></a><br>
 <sub><i>lingkungan & runtime</i></sub><br><br>
 `VS Code` → `GitHub` → `Laravel` → `MySQL`
 
@@ -260,7 +260,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:D6A84F,100:7B4B94&height=6" width="100%">
 
-<a href="RENCANA_MOCKUP.md"><b>🎨 Rencana Mockup</b></a><br>
+<a href="sprint-2/RENCANA_MOCKUP.md"><b>🎨 Rencana Mockup</b></a><br>
 <sub><i>rancangan antarmuka</i></sub><br><br>
 `Login` • `Dashboard` • `Kamar` • `Laporan`
 
