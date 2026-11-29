@@ -49,6 +49,7 @@ flowchart TD
     N --> O[Sistem Memperbarui Status Pembayaran]
     O --> P[Penghuni Melihat Status Lunas]
     P --> Q([Selesai])
+
 ## Penjelasan Diagram Activity
 
 Diagram Activity menggambarkan urutan aktivitas dalam proses pembayaran pada Sistem Informasi Manajemen Kos, mulai dari awal hingga proses selesai.
