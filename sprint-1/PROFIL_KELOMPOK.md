@@ -26,7 +26,7 @@
 
 <table width="100%">
 <tr>
-<td align="center" width="50%" valign="top">
+<td align="center"  valign="top">
 
 <img src="supendi.jpeg" width="120" alt="Foto Supendi">
 
@@ -34,7 +34,7 @@
 `24054119` • **Ketua Kelompok**
 
 </td>
-<td align="center" width="50%" valign="top">
+<td align="center"  valign="top">
 
 <img src="difa.jpeg" width="120" alt="Foto Difa Hani Sakila">
 
