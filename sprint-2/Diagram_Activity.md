@@ -29,3 +29,12 @@ flowchart TD
     O --> P[Penghuni Melihat Status Lunas]
     P --> Q([Selesai])
 ```
+## Penjelasan Diagram Konteks
+
+Diagram konteks menggambarkan hubungan antara Sistem Informasi Manajemen Kos dengan pihak-pihak yang berinteraksi dengan sistem. Terdapat tiga pihak utama, yaitu Admin, Pemilik Kos, dan Penghuni Kos.
+
+- **Admin:** Bertugas mengelola data pengguna, kamar, penghuni, pembayaran, dan laporan.
+- **Pemilik Kos:** Dapat melihat informasi kamar, penghuni, pembayaran, dan laporan kos.
+- **Penghuni Kos:** Dapat melihat informasi kamar, tagihan, serta mengirimkan konfirmasi pembayaran.
+
+Diagram ini menunjukkan hubungan antara pengguna dengan sistem serta membantu menjelaskan batasan dan fungsi utama sistem.
