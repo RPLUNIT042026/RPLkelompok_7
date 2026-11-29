@@ -1,6 +1,6 @@
 <div align="center">
 
-# ✦ DIAGRAM ACTIVITY — SPRINT 2 ✦
+# ✦ DIAGRAM ACTIVITY ✦
 
 <img src="https://img.shields.io/badge/SPRINT%202-ACTIVITY%20DIAGRAM-7B4B94?style=for-the-badge">
 <img src="https://img.shields.io/badge/KELOMPOK%207-INFORMATIKA%20UNSAM-C9A0DC?style=for-the-badge">
