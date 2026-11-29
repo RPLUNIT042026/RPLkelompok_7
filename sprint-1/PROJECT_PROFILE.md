@@ -1,4 +1,3 @@
-
 <div align="center">
 
 <img src="logo.png" width="110">
@@ -6,14 +5,16 @@
 # ✦ PROJECT PROFILE ✦
 
 <img src="https://img.shields.io/badge/PROJECT-IDENTITY-8B668F?style=for-the-badge">
+<img src="https://img.shields.io/badge/SPRINT-1-6C5CE7?style=for-the-badge">
+<img src="https://img.shields.io/badge/STACK-LARAVEL%20%26%20MYSQL-4A3F6B?style=for-the-badge">
 
 <br>
 
-*Get to Know Our Project.*
+*Sistem Informasi Manajemen Kos Berbasis Web — Terstruktur, Terpusat, dan Mudah Dikelola.*
 
 <br><br>
 
-<a href="README.md">⌂ HOME</a> |
+<a href="README.md">⌂ HOME</a> •
 <a href="PROJECT_CHARTER.md">PROJECT CHARTER →</a>
 
 </div>
@@ -28,14 +29,14 @@
 
 **🎓 PERGURUAN TINGGI**
 
-Universitas Samudera
+Universitas Samudera (Kota Langsa)
 
 </td>
 <td align="center" width="50%">
 
-**💻 PROGRAM STUDI**
+**🏛️ FAKULTAS & PRODI**
 
-Informatika
+Fakultas Sains dan Teknologi • Informatika
 
 </td>
 </tr>
@@ -44,7 +45,7 @@ Informatika
 
 **📚 MATA KULIAH**
 
-Rekayasa Perangkat Lunak
+Rekayasa Perangkat Lunak (Sprint 1)
 
 </td>
 <td align="center">
@@ -75,35 +76,33 @@ Kelompok 7
 
 ---
 
-## 🟣 02. ABOUT THE PROJECT
+## 🟣 02. TENTANG PROYEK & LATAR BELAKANG
 
-Sistem Informasi Manajemen Kos merupakan sebuah sistem berbasis web yang dirancang untuk membantu pemilik kos dalam mengelola data kamar, penghuni, pembayaran, dan informasi kos secara lebih mudah dan terorganisir.
+**Sistem Informasi Manajemen Kos Berbasis Web** dirancang untuk membantu pemilik atau pengelola kos menjalankan operasional harian secara terkomputerisasi—mulai dari pendataan kamar dan penghuni, pemantauan ketersediaan kamar, pencatatan pembayaran sewa, hingga pengelolaan keluhan penghuni[cite: 1].
 
-Pengelolaan kos yang masih dilakukan secara manual dapat menyebabkan kesulitan dalam pencatatan data penghuni, pemantauan ketersediaan kamar, serta pengelolaan pembayaran.
-
-Oleh karena itu, diperlukan sistem informasi yang dapat membantu meningkatkan efisiensi dan ketepatan pengelolaan kos.
+> **💡 Mengapa Sistem Ini Diperlukan?**
+> Pencatatan manual atau terpisah sering menyulitkan pengelola saat mencari data, mengecek status kamar, memantau pembayaran yang sudah atau belum lunas, maupun menyusun laporan[cite: 1]. Aplikasi web terpusat hadir agar administrasi lebih terstruktur, mudah diakses sesuai hak akses, dan minim kesalahan[cite: 1].
 
 ---
 
-## 🟡 03. TUJUAN PROYEK
+## 🟡 03. RUMUSAN MASALAH & TUJUAN
 
 <div align="center">
 
-*Our Goals, Our Direction.*
+*Dari Tantangan Operasional Menuju Solusi Terpusat.*
 
 </div>
 
-| No. | Tujuan |
-|:---:|---|
-| 🏠 01 | Mempermudah pemilik kos dalam mengelola data penghuni. |
-| 🛏️ 02 | Membantu pengelolaan informasi kamar dan ketersediaannya. |
-| 💳 03 | Mempermudah pencatatan pembayaran sewa kos. |
-| 📉 04 | Mengurangi kesalahan pencatatan administrasi secara manual. |
-| 📊 05 | Menyediakan informasi kos secara terstruktur dan mudah diakses. |
+| No. | Rumusan Masalah | Tujuan Project |
+|:---:|---|---|
+| 🧩 01 | Bagaimana merancang sistem untuk mengelola data kamar dan penghuni kos secara terpusat? | Membangun aplikasi manajemen kos berbasis web serta memudahkan pengelolaan data kamar dan penghuni. |
+| 💳 02 | Bagaimana membantu pengelola mencatat dan memantau pembayaran sewa kos? | Membantu pencatatan serta pemantauan pembayaran sewa kos. |
+| 🛏️ 03 | Bagaimana menyajikan informasi mengenai ketersediaan kamar dengan lebih mudah? | Menyediakan informasi status dan ketersediaan kamar. |
+| 📩 04 | Bagaimana membantu pengelola menyimpan dan melihat laporan serta keluhan penghuni? | Membantu pengelola menyimpan informasi keluhan dan membuat laporan pengelolaan kos[cite: 1]. |
 
 ---
 
-## 🟢 04. FITUR UTAMA
+## 🟢 04. FITUR UTAMA SISTEM
 
 <div align="center">
 
@@ -115,29 +114,29 @@ Oleh karena itu, diperlukan sistem informasi yang dapat membantu meningkatkan ef
 <tr>
 <td align="center" width="33%">
 
+<h1>🔐</h1>
+
+**LOGIN & HAK AKSES**
+
+<sub>Membatasi akses sistem berdasarkan peran pengguna.</sub>
+
+</td>
+<td align="center" width="33%">
+
 <h1>🏠</h1>
 
-**ROOM MANAGEMENT**
+**DATA KAMAR**
 
-<sub>Manajemen data kamar kos.</sub>
+<sub>Menambah, mengubah, melihat, dan menghapus data kamar serta statusnya.</sub>
 
 </td>
 <td align="center" width="33%">
 
 <h1>👥</h1>
 
-**TENANT MANAGEMENT**
+**DATA PENGHUNI**
 
-<sub>Manajemen data penghuni.</sub>
-
-</td>
-<td align="center" width="33%">
-
-<h1>💳</h1>
-
-**PAYMENT SYSTEM**
-
-<sub>Pencatatan pembayaran sewa.</sub>
+<sub>Mencatat dan memperbarui informasi penghuni kos.</sub>
 
 </td>
 </tr>
@@ -146,27 +145,38 @@ Oleh karena itu, diperlukan sistem informasi yang dapat membantu meningkatkan ef
 
 <h1>📋</h1>
 
-**ROOM STATUS**
+**KETERSEDIAAN KAMAR**
 
-<sub>Informasi status kamar.</sub>
+<sub>Menampilkan status kamar, seperti tersedia atau terisi.</sub>
 
 </td>
 <td align="center">
+
+<h1>💳</h1>
+
+**PENCATATAN PEMBAYARAN**
+
+<sub>Mencatat pembayaran sewa dan status pembayarannya.</sub>
+
+</td>
+<td align="center">
+
+<h1>📩</h1>
+
+**PENGELOLAAN KELUHAN**
+
+<sub>Mencatat keluhan atau laporan dari penghuni.</sub>
+
+</td>
+</tr>
+<tr>
+<td colspan="3" align="center">
 
 <h1>📊</h1>
 
-**REPORT SYSTEM**
+**LAPORAN**
 
-<sub>Laporan administrasi kos.</sub>
-
-</td>
-<td align="center">
-
-<h1>🔐</h1>
-
-**USER ACCESS**
-
-<sub>Login dan logout pengguna.</sub>
+<sub>Menyajikan rekap data kamar, penghuni, dan pembayaran.</sub>
 
 </td>
 </tr>
@@ -174,7 +184,15 @@ Oleh karena itu, diperlukan sistem informasi yang dapat membantu meningkatkan ef
 
 ---
 
-## 🔵 05. TEKNOLOGI YANG DIGUNAKAN
+## 🟠 05. MANFAAT & TARGET PENGGUNA
+
+* **🏠 Pemilik / Pengelola Kos:** Mengelola data kamar, penghuni, pembayaran, keluhan, dan laporan dalam satu aplikasi agar mudah dicari dan diperbarui.
+* **🚪 Penghuni Kos:** Memperoleh informasi kamar dan menyampaikan keluhan kepada pengelola melalui sistem sesuai hak akses yang diberikan.
+* **🛠️ Tim Pengembang:** Sarana penerapan analisis, perancangan, pemrograman, pengelolaan basis data, dan pengujian sistem[cite: 1].
+
+---
+
+## 🔵 06. TEKNOLOGI YANG DIGUNAKAN
 
 <div align="center">
 
@@ -186,19 +204,35 @@ Oleh karena itu, diperlukan sistem informasi yang dapat membantu meningkatkan ef
 
 <br><br>
 
-<img src="https://skillicons.dev/icons?i=html,css,js,php,laravel,mysql,git,github">
+<img src="https://skillicons.dev/icons?i=html,css,js,php,laravel,mysql,bootstrap,vscode,git,github">
 
 </div>
 
-| Teknologi | Fungsi |
+| Teknologi | Peran dalam Project |
 |---|---|
-| 🌐 HTML | Membuat struktur halaman web. |
-| 🎨 CSS | Mengatur tampilan website. |
-| ⚡ JavaScript | Menambahkan interaksi halaman. |
-| 🐘 PHP | Bahasa pemrograman backend. |
-| 🚀 Laravel | Framework pengembangan aplikasi. |
-| 🗄️ MySQL | Mengelola database. |
-| 🔄 Git & GitHub | Mengelola kode program dan kolaborasi tim. |
+| 🚀 **Laravel** | Framework PHP untuk membangun struktur dan proses aplikasi web. |
+| 🐘 **PHP** | Bahasa pemrograman sisi server. |
+| 🗄️ **MySQL** | Sistem basis data untuk menyimpan informasi kamar, penghuni, dan pembayaran. |
+| 🌐 **HTML & CSS** | Membangun struktur serta mengatur tampilan halaman web. |
+| ⚡ **JavaScript** | Menambahkan interaksi pada halaman web. |
+| 🎨 **Bootstrap** | Membantu membuat tampilan antarmuka yang responsif. |
+| 💻 **Visual Studio Code** | Editor untuk menulis dan mengelola kode program. |
+| 🔄 **Git & GitHub** | Mengelola versi kode dan kolaborasi tim[cite: 1]. |
+
+---
+
+## 🟣 07. RUANG LINGKUP & HASIL YANG DIHARAPKAN
+
+| ✅ Termasuk Ruang Lingkup | 🚫 Di Luar Ruang Lingkup |
+|---|---|
+| Pengelolaan akun dan proses login | Integrasi pembayaran otomatis dengan bank / payment gateway |
+| Pengelolaan data kamar dan status ketersediaannya | Pengembangan aplikasi mobile khusus Android atau iOS |
+| Pengelolaan data penghuni | Integrasi layanan pihak ketiga di luar kebutuhan utama |
+| Pencatatan pembayaran sewa kos | — |
+| Pencatatan dan pemantauan keluhan penghuni | — |
+| Penyajian laporan data kos dan pembayaran | — |
+
+> **🎯 Hasil yang Diharapkan:** Tersedianya aplikasi *Sistem Informasi Manajemen Kos Berbasis Web* yang mudah dipahami, menyimpan data secara terstruktur, teruji, dan terdokumentasi sebagai acuan awal pengembangan pada sprint berikutnya (dengan penyesuaian kebutuhan sesuai analisis serta kesepakatan kelompok dan dosen pengampu)[cite: 1].
 
 ---
 
@@ -208,8 +242,9 @@ Oleh karena itu, diperlukan sistem informasi yang dapat membantu meningkatkan ef
 
 ### DEVELOP • COLLABORATE • INNOVATE
 
-**KELOMPOK 7 — 2026**
+**KELOMPOK 7 • INFORMATIKA UNSAM • 2026**
 
-<a href="README.md">← BACK TO HOME</a>
+<a href="README.md">← BACK TO HOME</a> •
+<a href="PROJECT_CHARTER.md">PROJECT CHARTER →</a>
 
 </div>
