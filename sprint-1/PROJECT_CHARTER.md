@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="logo.png" width="110">
+<img src="../assest/logo.png" width="110">
 
 # ✦ PROJECT CHARTER ✦
 
@@ -14,7 +14,7 @@
 
 <br><br>
 
-<a href="README.md">⌂ HOME</a> •
+<a href="PROFILE_KELOMPOK.md">← PROFILE KELOMPOK</a>
 <a href="PROJECT_PROFILE.md">← PROJECT PROFILE</a>
 
 </div>
@@ -207,7 +207,7 @@ Dengan adanya Project Charter ini, seluruh anggota kelompok menyatakan memahami 
 
 <div align="center">
 
-<img src="logo.png" width="100">
+<img src="../assest/logo.png" width="100">
 
 ### ONE TEAM. ONE PROJECT. ONE VISION.
 
@@ -215,7 +215,7 @@ Dengan adanya Project Charter ini, seluruh anggota kelompok menyatakan memahami 
 
 <br>
 
-<a href="README.md">⌂ HOME</a> •
+<a href="PROFILE_KELOMPOK.md">← PROFILE KELOMPOK</a>
 <a href="PROJECT_PROFILE.md">← PROJECT PROFILE</a>
 
 </div>
