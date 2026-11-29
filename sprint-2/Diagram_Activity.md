@@ -25,7 +25,7 @@ config:
     lineColor: "#7B4B94"
     secondaryColor: "#FDF7E7"
     tertiaryColor: "#EFE4F7"
----
+
 flowchart TD
     A([Mulai]) --> B[Pengguna Membuka Sistem]
     B --> C[Memasukkan Username dan Password]
@@ -49,4 +49,3 @@ flowchart TD
     N --> O[Sistem Memperbarui Status Pembayaran]
     O --> P[Penghuni Melihat Status Lunas]
     P --> Q([Selesai])
-...
