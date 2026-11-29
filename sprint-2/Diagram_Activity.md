@@ -49,38 +49,4 @@ flowchart TD
     N --> O[Sistem Memperbarui Status Pembayaran]
     O --> P[Penghuni Melihat Status Lunas]
     P --> Q([Selesai])
-
-## 🟣 PENJELASAN DIAGRAM ACTIVITY (SPRINT 2)
-
-Diagram Activity ini menggambarkan alur kerja (*workflow*) proses login, pengecekan tagihan, pengiriman bukti pembayaran, hingga validasi status lunas pada **Sistem Informasi Manajemen Kos**.
-
-### 🔹 01. Ringkasan Alur per Fase
-
-| Fase | Pelaku / Komponen | Ringkasan Proses |
-| :--- | :--- | :--- |
-| **Autentikasi** | Penghuni & Sistem | Penghuni membuka sistem, mengisi *username* dan *password*, lalu sistem memvalidasi akun sebelum masuk ke **Dashboard**. |
-| **Transaksi Tagihan** | Penghuni | Penghuni memilih menu **Tagihan**, melihat tagihan kos, melakukan pembayaran, dan mengirimkan bukti pembayaran. |
-| **Verifikasi & Pelunasan** | Admin & Sistem | Admin memeriksa bukti pembayaran; jika valid dikonfirmasi dan sistem mengubah status menjadi **Lunas** hingga **Selesai**. |
-
----
-
-### 🔸 02. Titik Keputusan (*Decision Node*)
-
-* **Login Berhasil?**
-  * **Tidak:** Sistem menampilkan pesan kesalahan dan mengarahkan penghuni kembali mengisi *username* dan *password*.
-  * **Ya:** Penghuni masuk ke halaman **Dashboard**.
-* **Pembayaran Valid?**
-  * **Tidak:** Admin menolak pembayaran dan penghuni kembali melakukan pembayaran.
-  * **Ya:** Admin mengonfirmasi pembayaran, sistem memperbarui status pembayaran, lalu penghuni melihat status **Lunas** hingga proses **Selesai**.
-
----
-
-### 🟡 03. Rincian Urutan Langkah
-
-1. Proses dimulai (**Mulai**) saat penghuni membuka sistem dan memasukkan *username* serta *password*.
-2. Sistem mengevaluasi hasil login; jika gagal muncul pesan kesalahan dan kembali ke input kredensial, sedangkan jika berhasil masuk ke **Dashboard**.
-3. Penghuni memilih menu **Tagihan**, melihat tagihan kos, melakukan pembayaran, dan mengirim bukti pembayaran.
-4. Admin memeriksa bukti pembayaran; jika tidak valid maka ditolak dan kembali ke tahap pembayaran, sedangkan jika valid maka dikonfirmasi.
-5. Sistem memperbarui status pembayaran, penghuni melihat status **Lunas**, dan alur berakhir (**Selesai**).
-
-> **✦ Catatan:** Penjelasan ini disusun untuk mendokumentasikan alur aktivitas pembayaran beserta percabangan validasi login dan bukti transfer pada Sprint 2.
+...
