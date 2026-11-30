@@ -207,15 +207,15 @@
 <tr>
 <td width="33.33%" align="center" valign="middle">
 
-<a href="DIAGRAM_KONTEKS.md"><img src="https://img.shields.io/badge/DIAGRAM-01-4A285C?style=flat-square"></a><br><br>
-<a href="DIAGRAM_KONTEKS.md"><b>Diagram Konteks</b></a><br>
+<a href="sprint-2/Diagram_Konteks.md"><img src="https://img.shields.io/badge/DIAGRAM-01-4A285C?style=flat-square"></a><br><br>
+<a href="sprint-2/Diagram_Konteks.md"><b>Diagram Konteks</b></a><br>
 <sub><i>batas dan aliran data</i></sub>
 
 </td>
 <td width="33.33%" align="center" valign="middle">
 
-<a href="DIAGRAM_USE_CASE.md"><img src="https://img.shields.io/badge/DIAGRAM-02-7B4B94?style=flat-square"></a><br><br>
-<a href="DIAGRAM_USE_CASE.md"><b>Diagram Use Case</b></a><br>
+<a href="sprint-2/Diagram_Use_Case.md"><img src="https://img.shields.io/badge/DIAGRAM-02-7B4B94?style=flat-square"></a><br><br>
+<a href="sprint-2/Diagram_Use_Case.md"><b>Diagram Use Case</b></a><br>
 <sub><i>aktor dan hak akses</i></sub>
 
 </td>
@@ -230,22 +230,22 @@
 <tr>
 <td width="33.33%" align="center" valign="middle">
 
-<a href="DIAGRAM_SEQUENCE.md"><img src="https://img.shields.io/badge/DIAGRAM-04-7B4B94?style=flat-square"></a><br><br>
-<a href="DIAGRAM_SEQUENCE.md"><b>Diagram Sequence</b></a><br>
+<a href="sprint-2/Diagram_Sequence.md"><img src="https://img.shields.io/badge/DIAGRAM-04-7B4B94?style=flat-square"></a><br><br>
+<a href="sprint-2/Diagram_Sequence.md"><b>Diagram Sequence</b></a><br>
 <sub><i>interaksi komponen</i></sub>
 
 </td>
 <td width="33.33%" align="center" valign="middle">
 
-<a href="DIAGRAM_DEVELOPMENT.md"><img src="https://img.shields.io/badge/DIAGRAM-05-4A285C?style=flat-square"></a><br><br>
-<a href="DIAGRAM_DEVELOPMENT.md"><b>Diagram Development</b></a><br>
+<a href="sprint-2/Diagram_Development.md"><img src="https://img.shields.io/badge/DIAGRAM-05-4A285C?style=flat-square"></a><br><br>
+<a href="sprint-2/Diagram_Development.md"><b>Diagram Development</b></a><br>
 <sub><i>lingkungan &amp; runtime</i></sub>
 
 </td>
 <td width="33.33%" align="center" valign="middle">
 
-<a href="RENCANA_MOCKUP.md"><img src="https://img.shields.io/badge/MOCKUP-06-D6A84F?style=flat-square"></a><br><br>
-<a href="RENCANA_MOCKUP.md"><b>Rencana Mockup</b></a><br>
+<a href="sprint-2/Rencana_Mockup.md"><img src="https://img.shields.io/badge/MOCKUP-06-D6A84F?style=flat-square"></a><br><br>
+<a href="sprint-2/Rencana_Mockup.md"><b>Rencana Mockup</b></a><br>
 <sub><i>rancangan antarmuka</i></sub>
 
 </td>
