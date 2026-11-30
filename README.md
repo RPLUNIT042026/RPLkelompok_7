@@ -39,11 +39,15 @@
 
 <br><br>
 
-<a href="PROJECT_PROFILE.md">
+<a href="sprint-1/PROJECT_PROFILE.md">
 <img src="https://img.shields.io/badge/PROJECT_PROFILE-8B668F?style=for-the-badge">
 </a>
 
-<a href="PROJECT_CHARTER.md">
+<a href="sprint-1/PROJECT_CHARTER.md">
+<img src="https://img.shields.io/badge/PROJECT_CHARTER-C58B9B?style=for-the-badge">
+</a>
+
+<a href="sprint-1/PROFIL_KELOMPOK.md">
 <img src="https://img.shields.io/badge/PROJECT_CHARTER-C58B9B?style=for-the-badge">
 </a>
 
