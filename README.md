@@ -182,15 +182,22 @@
 <tr>
 <td width="50%" align="center" valign="middle">
 
-<a href="PROJECT_PROFILE.md"><img src="https://img.shields.io/badge/SPRINT%2001-PROJECT%20PROFILE-4A285C?style=flat-square"></a><br><br>
-<a href="PROJECT_PROFILE.md"><b>Project Profile</b></a><br>
+<a href="sprint-1/PROJECT_PROFILE.md"><img src="https://img.shields.io/badge/SPRINT%2001-PROJECT%20PROFILE-4A285C?style=flat-square"></a><br><br>
+<a href="sprint-1/PROJECT_PROFILE.md"><b>Project Profile</b></a><br>
 <sub><i>profil dan fitur sistem</i></sub>
 
 </td>
 <td width="50%" align="center" valign="middle">
 
-<a href="PROJECT_CHARTER.md"><img src="https://img.shields.io/badge/SPRINT%2001-PROJECT%20CHARTER-7B4B94?style=flat-square"></a><br><br>
-<a href="PROJECT_CHARTER.md"><b>Project Charter</b></a><br>
+<a href="sprint-1/PROJECT_CHARTER.md"><img src="https://img.shields.io/badge/SPRINT%2001-PROJECT%20CHARTER-7B4B94?style=flat-square"></a><br><br>
+<a href="sprint-1/PROJECT_CHARTER.md"><b>Project Charter</b></a><br>
+<sub><i>ruang lingkup dan tim</i></sub>
+
+</td>
+<td width="50%" align="center" valign="middle">
+
+<a href="sprint-1/PROFIL_KELOMPOK.md"><img src="https://img.shields.io/badge/SPRINT%2001-PROJECT%20CHARTER-7B4B94?style=flat-square"></a><br><br>
+<a href="sprint-1/PROFIL_KELOMPOK.md"><b>Project Charter</b></a><br>
 <sub><i>ruang lingkup dan tim</i></sub>
 
 </td>
