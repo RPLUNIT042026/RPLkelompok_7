@@ -221,8 +221,8 @@
 </td>
 <td width="33.33%" align="center" valign="middle">
 
-<a href="DIAGRAM_ACTIVITY.md"><img src="https://img.shields.io/badge/DIAGRAM-03-8B668F?style=flat-square"></a><br><br>
-<a href="DIAGRAM_ACTIVITY.md"><b>Diagram Activity</b></a><br>
+<a href="sprint-2/Diagram_Activity.md"><img src="https://img.shields.io/badge/DIAGRAM-03-8B668F?style=flat-square"></a><br><br>
+<a href="sprint-2/Diagram_Activity.md"><b>Diagram Activity</b></a><br>
 <sub><i>alur aktivitas proses</i></sub>
 
 </td>
