@@ -30,8 +30,7 @@
 
 <div align="center">
 
-<img src="
-" alt="Diagram Activity Swimlane - Sistem Informasi Manajemen Kos (Sprint 2)" />
+<img src="../assest/activity.jpg" alt="Diagram Activity Swimlane - Sistem Informasi Manajemen Kos (Sprint 2)" />
 
 *Diagram Activity - Sistem Informasi Manajemen Kos (Sprint 2)*
 
