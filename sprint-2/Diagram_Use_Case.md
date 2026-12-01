@@ -24,7 +24,7 @@
 
 <div align="center">
 
-<img src="image_generation_content/16101550594257856685" alt="Diagram Use Case - Sistem Informasi Manajemen Kos (Sprint 2)" />
+<img src="../assest/USE_CASE_MIK.jpg" alt="Diagram Use Case - Sistem Informasi Manajemen Kos (Sprint 2)" />
 
 *Diagram Use Case - Sistem Informasi Manajemen Kos (Sprint 2)*
 
