@@ -16,6 +16,12 @@
 
 *Interaksi Aktor (Admin, Pemilik Kos, Penghuni Kos) dengan Fungsi Utama Sistem*
 
+<br>
+
+<a href="https://github.com/RPLUNIT042026/RPLkelompok_7/blob/main/README.md">
+  <img src="https://img.shields.io/badge/⬅%20KEMBALI%20KE-README.MD%20UTAMA-7B4B94?style=for-the-badge" alt="Kembali ke README.md" />
+</a>
+
 </div>
 
 ---
@@ -82,6 +88,12 @@ Diagram ini membantu memperjelas hak akses fungsional setiap aktor di dalam bata
 ---
 
 <div align="center">
+
+<a href="https://github.com/RPLUNIT042026/RPLkelompok_7/blob/main/README.md">
+  <img src="https://img.shields.io/badge/⬅%20KEMBALI%20KE-README.MD%20UTAMA-C9A0DC?style=for-the-badge" alt="Kembali ke README.md" />
+</a>
+
+<br><br>
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Plus+Jakarta+Sans&weight=800&size=18&pause=1200&color=C9A0DC&center=true&vCenter=true&repeat=true&width=460&lines=ONE+TEAM.+ONE+PROJECT.+ONE+VISION.;KELOMPOK+7+%E2%80%A2+INFORMATIKA+UNSAM+%E2%80%A2+2026" alt="Footer Typing SVG" />
