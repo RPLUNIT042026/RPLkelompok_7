@@ -28,69 +28,20 @@
 
 ## 🟣 01. DIAGRAM ALUR AKTIVITAS (SWIMLANE)
 
-```mermaid
-flowchart TD
-    subgraph L1["<b>Penghuni Kos</b>"]
-        direction TB
-        Start(["●"]) --> A1(["Membuka Sistem & Login (UC1)"])
-        A2(["Masuk ke Dashboard"]) --> A3(["Melihat Tagihan (UC8)"])
-        A3 --> A4(["Melakukan Pembayaran & Kirim Bukti (UC9)"])
-        A5(["Melihat Status Lunas"]) --> End(["◉"])
-    end
+<div align="center">
 
-    subgraph L2["<b>Sistem Informasi Kos</b>"]
-        direction TB
-        S1(["Memvalidasi Login"]) --> D1{"Login Berhasil?"}
-        D1 -->|Tidak| S2(["Tampilkan Pesan Kesalahan"])
-        D1 -->|Ya| A2
-        P1(["Memperbarui Status Lunas"]) --> A5
-    end
+<img src="
+" alt="Diagram Activity Swimlane - Sistem Informasi Manajemen Kos (Sprint 2)" />
 
-    subgraph L3["<b>Admin / Pemilik Kos</b>"]
-        direction TB
-        M1(["Memeriksa Pembayaran (UC5)"]) --> D2{"Pembayaran Valid?"}
-        D2 -->|Tidak| M2(["Tolak Pembayaran"])
-        D2 -->|Ya| M3(["Mengonfirmasi Pembayaran"])
-    end
+*Diagram Activity - Sistem Informasi Manajemen Kos (Sprint 2)*
 
-    A1 --> S1
-    S2 -.-> A1
-    A4 --> M1
-    M2 -.-> A4
-    M3 --> P1
-
-    style L1 fill:#F3EED2,stroke:#111111,stroke-width:2px,color:#111111
-    style L2 fill:#F3EED2,stroke:#111111,stroke-width:2px,color:#111111
-    style L3 fill:#F3EED2,stroke:#111111,stroke-width:2px,color:#111111
-
-    style Start fill:#111111,stroke:#111111,color:#111111
-    style End fill:#111111,stroke:#111111,stroke-width:3px,color:#ffffff
-
-    style A1 fill:#ffffff,stroke:#111111,stroke-width:1.5px,color:#111111
-    style A2 fill:#ffffff,stroke:#111111,stroke-width:1.5px,color:#111111
-    style A3 fill:#ffffff,stroke:#111111,stroke-width:1.5px,color:#111111
-    style A4 fill:#ffffff,stroke:#111111,stroke-width:1.5px,color:#111111
-    style A5 fill:#ffffff,stroke:#111111,stroke-width:1.5px,color:#111111
-
-    style S1 fill:#ffffff,stroke:#111111,stroke-width:1.5px,color:#111111
-    style S2 fill:#ffffff,stroke:#111111,stroke-width:1.5px,color:#111111
-    style P1 fill:#ffffff,stroke:#111111,stroke-width:1.5px,color:#111111
-
-    style M1 fill:#ffffff,stroke:#111111,stroke-width:1.5px,color:#111111
-    style M2 fill:#ffffff,stroke:#111111,stroke-width:1.5px,color:#111111
-    style M3 fill:#ffffff,stroke:#111111,stroke-width:1.5px,color:#111111
-
-    style D1 fill:#ffffff,stroke:#111111,stroke-width:1.5px,color:#111111
-    style D2 fill:#ffffff,stroke:#111111,stroke-width:1.5px,color:#111111
-```
-
-*Diagram Activity Swimlane - Sistem Informasi Manajemen Kos (Sprint 2)*
+</div>
 
 ---
 
 ## 🟣 02. PENJELASAN DIAGRAM ACTIVITY
 
-Diagram Activity disusun menggunakan *swimlane* bergaya UML klasik dengan batas kolom peran/komponen dan alur keputusan (`decision node`) yang disesuaikan dengan *use case* pada **Sistem Informasi Manajemen Kos** (`Login` / `UC1`, `Melihat Tagihan` / `UC8`, `Melakukan Konfirmasi Pembayaran` / `UC9`, dan `Mengelola Pembayaran` / `UC5`).
+Diagram Activity disusun menggunakan *swimlane* vertikal bergaya UML klasik dengan batas kolom peran/komponen dan alur keputusan (`decision node`) yang disesuaikan dengan *use case* pada **Sistem Informasi Manajemen Kos** (`Login` / `UC1`, `Melihat Tagihan` / `UC8`, `Melakukan Konfirmasi Pembayaran` / `UC9`, dan `Mengelola Pembayaran` / `UC5`).
 
 Setiap kolom *swimlane* memisahkan tanggung jawab aktivitas secara jelas:
 
