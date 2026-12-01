@@ -22,58 +22,27 @@
 
 ## 🟣 01. DIAGRAM USE CASE SISTEM
 
-```mermaid
-flowchart LR
-    Admin([Admin])
-    Pemilik([Pemilik Kos])
-    Penghuni([Penghuni Kos])
+<div align="center">
 
-    subgraph Sistem["Sistem Informasi Manajemen Kos"]
-        UC1([Login])
-        UC2([Mengelola Data Pengguna])
-        UC3([Mengelola Data Kamar])
-        UC4([Mengelola Data Penghuni])
-        UC5([Mengelola Pembayaran])
-        UC6([Melihat Laporan])
-        UC7([Melihat Informasi Kamar])
-        UC8([Melihat Tagihan])
-        UC9([Melakukan Konfirmasi Pembayaran])
-        UC10([Mengelola Profil])
-    end
+<img src="image_generation_content/16101550594257856685" alt="Diagram Use Case - Sistem Informasi Manajemen Kos (Sprint 2)" />
 
-    Admin --> UC1
-    Admin --> UC2
-    Admin --> UC3
-    Admin --> UC4
-    Admin --> UC5
-    Admin --> UC6
+*Diagram Use Case - Sistem Informasi Manajemen Kos (Sprint 2)*
 
-    Pemilik --> UC1
-    Pemilik --> UC3
-    Pemilik --> UC4
-    Pemilik --> UC5
-    Pemilik --> UC6
-
-    Penghuni --> UC1
-    Penghuni --> UC7
-    Penghuni --> UC8
-    Penghuni --> UC9
-    Penghuni --> UC10
-```
+</div>
 
 ---
 
 ## 🟣 02. PENJELASAN DIAGRAM USE CASE
 
-Diagram Use Case menggambarkan interaksi antara aktor dengan **Sistem Informasi Manajemen Kos**, serta memetakan fitur atau fungsionalitas utama (`UC1`–`UC10`) yang dapat diakses oleh masing-masing peran pengguna.
+Diagram Use Case menggambarkan interaksi antara aktor dengan **Sistem Informasi Manajemen Kos**, serta memetakan fitur atau fungsionalitas utama (`UC1`–`UC10`) yang berada di dalam batas sistem (`<<system>> Sistem Informasi Manajemen Kos`) dan dapat diakses oleh masing-masing peran pengguna.
 
-Terdapat tiga aktor utama dalam sistem:
+Terdapat tiga aktor utama dalam diagram:
 
-- **Admin:** Mengakses login serta mengelola data pengguna, data kamar, data penghuni, pembayaran, dan melihat laporan.
-- **Pemilik Kos:** Mengakses login serta mengelola/memantau data kamar, data penghuni, pembayaran, dan melihat laporan.
-- **Penghuni Kos:** Mengakses login serta melihat informasi kamar, melihat tagihan, melakukan konfirmasi pembayaran, dan mengelola profil.
+- **Admin (sisi kiri):** Mengakses `Login` serta mengelola data pengguna, data kamar, data penghuni, pembayaran, dan melihat laporan (`UC1`–`UC6`).
+- **Pemilik Kos (sisi kiri):** Mengakses `Login` serta mengelola/memantau data kamar, data penghuni, pembayaran, dan melihat laporan (`UC1`, `UC3`–`UC6`).
+- **Penghuni Kos (sisi kanan):** Mengakses `Login` serta melihat informasi kamar, melihat tagihan, melakukan konfirmasi pembayaran, dan mengelola profil (`UC1`, `UC7`–`UC10`).
 
-Diagram ini membantu memperjelas hak akses fungsional setiap aktor di dalam batasan **Sistem Informasi Manajemen Kos**.
+Diagram ini membantu memperjelas hak akses fungsional setiap aktor di dalam batasan **Sistem Informasi Manajemen Kos** dengan susunan aktor di sisi kiri dan kanan serta *use case* berbentuk oval di dalam kotak sistem.
 
 ### 🔹 Badge Aktor & Cakupan Use Case
 
@@ -98,8 +67,8 @@ Diagram ini membantu memperjelas hak akses fungsional setiap aktor di dalam bata
 
 ### 🔸 Ringkasan Hak Akses per Aktor
 
-- **Admin (`UC1`–`UC6`):** Memiliki akses penuh terhadap autentikasi (`Login`), administrasi pengguna (`Mengelola Data Pengguna`), pengelolaan operasional (`Mengelola Data Kamar`, `Mengelola Data Penghuni`, `Mengelola Pembayaran`), serta `Melihat Laporan`.
-- **Pemilik Kos (`UC1`, `UC3`–`UC6`):** Dapat melakukan `Login`, `Mengelola Data Kamar`, `Mengelola Data Penghuni`, `Mengelola Pembayaran`, dan `Melihat Laporan` (tanpa `Mengelola Data Pengguna` pada diagram).
+- **Admin (`UC1`–`UC6`):** Memiliki akses terhadap autentikasi (`Login`), administrasi pengguna (`Mengelola Data Pengguna`), pengelolaan operasional (`Mengelola Data Kamar`, `Mengelola Data Penghuni`, `Mengelola Pembayaran`), serta `Melihat Laporan`.
+- **Pemilik Kos (`UC1`, `UC3`–`UC6`):** Dapat melakukan `Login`, `Mengelola Data Kamar`, `Mengelola Data Penghuni`, `Mengelola Pembayaran`, dan `Melihat Laporan`.
 - **Penghuni Kos (`UC1`, `UC7`–`UC10`):** Dapat melakukan `Login`, `Melihat Informasi Kamar`, `Melihat Tagihan`, `Melakukan Konfirmasi Pembayaran`, dan `Mengelola Profil`.
 
 ### 🟡 Rincian Kelompok Use Case Sistem
