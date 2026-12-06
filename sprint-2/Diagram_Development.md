@@ -21,26 +21,14 @@
 ---
 
 ## 🟣 01. DIAGRAM ALUR PENGEMBANGAN & ARSITEKTUR
+<div align="center">
 
-```mermaid
-flowchart TD
-    A[Pengguna]
-    B[Web Browser]
-    C[Aplikasi Laravel]
-    D[Database MySQL]
-    E[Developer]
-    F[Visual Studio Code]
-    G[GitHub]
+<img src="../assest/diagram development.jpeg" alt="Diagram Development - Sistem Informasi Manajemen Kos (Sprint 2)" />
 
-    A --> B
-    B --> C
-    C --> D
+*Diagram Development - Sistem Informasi Manajemen Kos (Sprint 2)*
 
-    E --> F
-    F --> C
-    F --> G
-    G --> F
-```
+</div>
+
 
 ---
 
