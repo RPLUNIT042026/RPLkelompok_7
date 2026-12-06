@@ -21,34 +21,13 @@
 ---
 
 ## 🟣 01. DIAGRAM ALUR SEKUENS INTERAKSI
+<div align="center">
 
-```mermaid
-sequenceDiagram
-    actor P as Penghuni
-    participant A as Aplikasi Web
-    participant D as Database
-    actor AD as Admin
+<img src="../assest/diagram sequence.jpg" alt="Diagram Sequence Swimlane - Sistem Informasi Manajemen Kos (Sprint 2)" />
 
-    P->>A: Login
-    A->>D: Memeriksa akun
-    D-->>A: Hasil validasi
-    A-->>P: Menampilkan dashboard
+*Diagram Sequence - Sistem Informasi Manajemen Kos (Sprint 2)*
 
-    P->>A: Membuka menu tagihan
-    A->>D: Meminta data tagihan
-    D-->>A: Mengirim data tagihan
-    A-->>P: Menampilkan tagihan
-
-    P->>A: Mengirim bukti pembayaran
-    A->>D: Menyimpan bukti pembayaran
-    D-->>A: Konfirmasi penyimpanan
-    A-->>AD: Notifikasi pembayaran baru
-
-    AD->>A: Memeriksa pembayaran
-    A->>D: Memperbarui status pembayaran
-    D-->>A: Status berhasil diperbarui
-    A-->>P: Menampilkan status pembayaran
-```
+</div>
 
 ---
 
