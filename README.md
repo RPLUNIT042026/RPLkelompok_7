@@ -376,12 +376,6 @@
 
 <br><br>
 
-<a href="https://rplunit042026.github.io/RPLkelompok_7/">
-https://rplunit042026.github.io/RPLkelompok_7/
-</a>
-
-<br><br>
-
 <img src="https://img.shields.io/badge/PROJECT-2026-8B668F?style=flat-square">
 <img src="https://img.shields.io/badge/TEAM-07-D6A84F?style=flat-square">
 <img src="https://img.shields.io/badge/PLATFORM-WEB%20APPLICATION-7B4B94?style=flat-square">
