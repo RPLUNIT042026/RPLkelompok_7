@@ -42,162 +42,32 @@ Mockup merupakan rancangan awal tampilan aplikasi yang digunakan untuk memberika
 
 ---
 
-## 🟣 02. RANCANGAN HALAMAN APLIKASI
+## 🟣 02. DIAGRAM KONTEKS SISTEM
 
-Sistem Informasi Manajemen Kos dirancang dengan tiga jenis hak akses pengguna, yaitu Admin, Pemilik Kos, dan Penghuni Kos. Setiap pengguna memiliki dashboard dan fitur yang berbeda sesuai dengan kebutuhan masing-masing.
+Diagram konteks menggambarkan hubungan antara Sistem Informasi Manajemen Kos dengan tiga entitas utama yang berinteraksi dengan sistem, yaitu Admin, Pemilik Kos, dan Penghuni Kos.
 
-### 🔸 A. Halaman Login
+### 🔹 Diagram Konteks
 
-Halaman login digunakan oleh Admin, Pemilik Kos, dan Penghuni Kos untuk masuk ke dalam sistem menggunakan akun masing-masing.
+<div align="center">
 
-**Fitur:**
-- Input username.
-- Input password.
-- Tombol login.
-- Pengalihan halaman berdasarkan hak akses pengguna.
+<img src="images/diagram-konteks.png" alt="Diagram Konteks Sistem Informasi Manajemen Kos" width="100%">
 
-### 🔸 B. Dashboard Admin
+**Gambar 1. Diagram Konteks Sistem Informasi Manajemen Kos**
 
-Dashboard Admin merupakan halaman utama yang digunakan untuk mengelola seluruh data dan aktivitas sistem informasi manajemen kos.
+</div>
 
-**Fitur:**
-- Menampilkan total kamar.
-- Menampilkan jumlah kamar terisi.
-- Menampilkan jumlah kamar kosong.
-- Menampilkan total pendapatan atau pembayaran.
-- Menampilkan grafik pendapatan.
-- Menampilkan aktivitas terbaru.
-- Menampilkan pengingat dan notifikasi.
+### 🔹 Penjelasan Entitas
 
-### 🔸 C. Dashboard Pemilik Kos
+- **Admin:** Melakukan login dan pengelolaan data, kemudian menerima informasi data kos dari sistem.
+- **Pemilik Kos:** Mengirimkan data kamar dan pembayaran serta menerima laporan kamar dan pembayaran.
+- **Penghuni Kos:** Mengirimkan data diri dan pembayaran serta menerima informasi kamar dan tagihan.
 
-Dashboard Pemilik Kos digunakan untuk membantu pemilik memantau kondisi dan perkembangan usaha kos secara keseluruhan.
+### 🔹 Keterangan Arus Data
 
-**Fitur:**
-- Menampilkan total kamar.
-- Menampilkan jumlah kamar terisi dan kosong.
-- Menampilkan total pendapatan bulanan.
-- Menampilkan grafik pendapatan.
-- Menampilkan persentase status kamar.
-- Menampilkan daftar penyewa terbaru.
-- Menampilkan pengingat pembayaran.
-- Menampilkan informasi perawatan dan ketersediaan kamar.
+- **Data Masuk:** Informasi yang dikirimkan pengguna ke dalam sistem.
+- **Data Keluar:** Informasi yang diberikan sistem kepada pengguna.
 
-### 🔸 D. Dashboard Penghuni Kos
-
-Dashboard Penghuni Kos merupakan halaman utama yang digunakan penghuni untuk melihat informasi kamar dan pembayaran kos.
-
-**Fitur:**
-- Menampilkan nama penghuni.
-- Menampilkan nomor kamar yang ditempati.
-- Menampilkan status pembayaran.
-- Menampilkan informasi tagihan bulan berjalan.
-- Menampilkan pengumuman dari pengelola kos.
-- Menampilkan riwayat pembayaran terakhir.
-- Tombol untuk melihat detail kamar dan pembayaran.
-
-### 🔸 E. Halaman Data Kamar
-
-Halaman ini digunakan untuk mengelola informasi kamar kos.
-
-**Fitur:**
-- Menambahkan data kamar.
-- Mengubah data kamar.
-- Menghapus data kamar.
-- Melihat nomor kamar.
-- Melihat status kamar (terisi atau kosong).
-- Melihat informasi kamar.
-
-### 🔸 F. Halaman Data Penghuni
-
-Halaman ini digunakan untuk mengelola informasi penghuni yang tinggal di kos.
-
-**Fitur:**
-- Nama penghuni.
-- Nomor kamar.
-- Nomor telepon.
-- Tanggal masuk.
-- Menambahkan data penghuni.
-- Mengubah data penghuni.
-- Menghapus data penghuni.
-
-### 🔸 G. Halaman Pembayaran
-
-Halaman pembayaran digunakan untuk mencatat dan memeriksa pembayaran kos.
-
-**Fitur:**
-- Informasi tagihan bulanan.
-- Nama penghuni.
-- Jumlah pembayaran.
-- Tanggal pembayaran.
-- Bukti pembayaran.
-- Status pembayaran (lunas atau belum lunas).
-
-### 🔸 H. Halaman Riwayat Pembayaran Penghuni
-
-Halaman ini digunakan penghuni untuk melihat catatan pembayaran kos yang telah dilakukan.
-
-**Fitur:**
-- Menampilkan riwayat pembayaran setiap bulan.
-- Menampilkan jumlah pembayaran.
-- Menampilkan tanggal pembayaran.
-- Menampilkan status pembayaran.
-- Melihat bukti pembayaran.
-
-### 🔸 I. Halaman Laporan
-
-Halaman laporan digunakan untuk menampilkan rekapitulasi data kos agar lebih mudah dipantau dan diperiksa.
-
-**Fitur:**
-- Laporan data kamar.
-- Laporan data penghuni.
-- Laporan pembayaran.
-- Rekapitulasi pendapatan kos.
-
-### 🔹 Peta Navigasi Antarhalaman Mockup
-
-Berikut merupakan gambaran alur navigasi halaman berdasarkan hak akses masing-masing pengguna.
-
-```mermaid
-flowchart TD
-    A[Halaman Login] --> B{Hak Akses Pengguna}
-
-    B --> C[Dashboard Admin]
-    B --> D[Dashboard Pemilik Kos]
-    B --> E[Dashboard Penghuni Kos]
-
-    C --> F[Data Kamar]
-    C --> G[Data Penghuni]
-    C --> H[Pembayaran]
-    C --> I[Laporan]
-
-    D --> J[Informasi Kamar]
-    D --> K[Informasi Penyewa]
-    D --> L[Grafik Pendapatan]
-    D --> M[Pengingat & Notifikasi]
-    D --> I
-
-    E --> N[Profil Penghuni]
-    E --> O[Informasi Kamar]
-    E --> P[Pembayaran]
-    E --> Q[Riwayat Pembayaran]
-
-    H --> Q
-```
-
-### 🟡 Matriks Ringkasan Rancangan Halaman
-
-| Kode | Halaman | Pengguna / Fokus Utama | Fitur Utama |
-| :--- | :--- | :--- | :--- |
-| A | Halaman Login | Semua pengguna | Username, password, login |
-| B | Dashboard Admin | Admin | Total kamar, kamar terisi, kamar kosong, pendapatan, aktivitas |
-| C | Dashboard Pemilik Kos | Pemilik Kos | Grafik pendapatan, status kamar, daftar penyewa, pengingat |
-| D | Dashboard Penghuni Kos | Penghuni Kos | Informasi kamar, tagihan, status pembayaran |
-| E | Data Kamar | Admin | Tambah, ubah, hapus, dan status kamar |
-| F | Data Penghuni | Admin | Nama, nomor kamar, telepon, tanggal masuk |
-| G | Pembayaran | Admin | Tagihan, jumlah, tanggal, bukti, status pembayaran |
-| H | Riwayat Pembayaran | Penghuni Kos | Riwayat tagihan, tanggal, jumlah, bukti pembayaran |
-| I | Laporan | Admin & Pemilik Kos | Laporan kamar, penghuni, dan pembayaran |
+Diagram konteks ini menunjukkan bahwa seluruh aktivitas pertukaran data antara Admin, Pemilik Kos, dan Penghuni Kos dilakukan melalui Sistem Informasi Manajemen Kos.
 
 ---
 
