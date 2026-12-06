@@ -50,7 +50,7 @@ Diagram konteks menggambarkan hubungan antara Sistem Informasi Manajemen Kos den
 
 <div align="center">
 
-<img src="images/diagram-konteks.png" alt="Diagram Konteks Sistem Informasi Manajemen Kos" width="100%">
+<img src="../assest/Dasbor SIM KOS Ungu Modern.png" alt="Diagram Konteks Sistem Informasi Manajemen Kos" width="100%">
 
 **Gambar 1. Diagram Konteks Sistem Informasi Manajemen Kos**
 
